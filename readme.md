@@ -17,6 +17,7 @@ A fast-paced, dark-mode 2D Brick Breaker arcade game built with vanilla HTML, CS
 \- \*\*Instant Restart:\*\* Reset the board and replay with a single click.
 
 
+[click to view](https://minshida-latheef.github.io/brick-blast/)
 
 \## Getting Started
 
